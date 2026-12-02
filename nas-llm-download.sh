@@ -9,7 +9,7 @@ REVISION="${REVISION:-main}"
 usage() {
   cat <<'EOF'
 Usage:
-  nas-hf-download.sh <owner/repo> [dest-dir]
+  nas-llm-download.sh <owner/repo> [dest-dir]
 
 Environment:
   HF_ENDPOINT   default https://hf-mirror.com
@@ -19,7 +19,7 @@ Environment:
 Example (on the NAS, after SSH):
   mkdir -p /volume1/DAVID/omlx-models
   cd /volume1/DAVID/omlx-models
-  sh nas-hf-download.sh Jundot/Muse-Glimmer-30B-oQ4e
+  sh nas-llm-download.sh Jundot/Muse-Glimmer-30B-oQ4e
 EOF
   exit 1
 }

@@ -1,4 +1,4 @@
-# nas-hf-download
+# nas-llm-download
 
 在 **NAS 本机**用国内镜像下载 Hugging Face 大模型。流量走 NAS 宽带，文件直接落 NAS 硬盘。
 
@@ -23,14 +23,14 @@
 
 ```sh
 cd /volume1/DAVID/omlx-models
-chmod a+x nas-hf-download.sh
-sh nas-hf-download.sh Jundot/Muse-Glimmer-30B-oQ4e
+chmod a+x nas-llm-download.sh
+sh nas-llm-download.sh Jundot/Muse-Glimmer-30B-oQ4e
 ```
 
 第二个参数可指定目录：
 
 ```sh
-sh nas-hf-download.sh Jundot/Muse-Glimmer-30B-oQ4e /volume1/DAVID/omlx-models/Jundot/Muse-Glimmer-30B-oQ4e
+sh nas-llm-download.sh Jundot/Muse-Glimmer-30B-oQ4e /volume1/DAVID/omlx-models/Jundot/Muse-Glimmer-30B-oQ4e
 ```
 
 `wget` 会刷进度和速度。中断后再跑同一条命令会续传。
