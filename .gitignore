@@ -1,0 +1,12 @@
+.DS_Store
+*.swp
+omlx-models/
+*.safetensors
+*.gguf
+*.bin
+.hfd/
+__pycache__/
+.env
+.env.*
+hf-token
+*.log
